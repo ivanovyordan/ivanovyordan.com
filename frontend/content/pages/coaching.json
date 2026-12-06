@@ -72,6 +72,10 @@
           "answer": "The discovery call is 30 minutes, and the calendar is at the bottom of this page. After that you book each call yourself, so you can put one in the week before the meeting that matters."
         },
         {
+          "question": "I'd have to pay for this myself.",
+          "answer": "Many of my clients expense it through their learning and development budget. I send an invoice you can attach to the request, and on the discovery call I can help you work out how to frame it for your manager."
+        },
+        {
           "question": "This won't work in my org.",
           "answer": "Every call starts from how your org works, who sets priorities, who funds the team and what your manager needs to see. If it can't work where you are, the discovery call is where I tell you."
         }
