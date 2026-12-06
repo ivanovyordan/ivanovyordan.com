@@ -9,9 +9,15 @@
   },
   "sections": [
     {
-      "_block": "cta-section",
+      "_block": "hero",
+      "badge": "1-on-1 coaching",
       "title": "You're in",
-      "description": "Thank you. Book your first call with the link below, and use the same link for every call after it, one at a time, whenever suits you. If there's a document you're about to send or a meeting you're dreading, bring it to the first call.",
+      "subtitle": "Thank you. If there's a document you're about to send or a meeting you're dreading, bring it to the first call."
+    },
+    {
+      "_block": "cta-section",
+      "title": "Book your first call",
+      "description": "Use the link below for every call, one at a time, whenever suits you.",
       "buttonText": "Book your first call",
       "buttonUrl": "https://book.ivanovyordan.com/private-coaching-call-prepaid"
     }
