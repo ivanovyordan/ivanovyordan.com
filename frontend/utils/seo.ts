@@ -240,9 +240,9 @@ export function generateLlmsTxt(): string {
       `- Newsletter: [${siteConfig.newsletter.name}](${siteConfig.newsletter.url})`
     );
   }
-  if (siteConfig.bookingUrl) facts.push(`- Booking: ${siteConfig.bookingUrl}`);
-  if (siteConfig.discoveryCallUrl) facts.push(`- Free discovery call: ${siteConfig.discoveryCallUrl}`);
-  if (siteConfig.flagshipUrl) facts.push(`- Flagship (6 private coaching calls): ${siteConfig.flagshipUrl}`);
+  if (siteConfig.discoveryCallUrl) facts.push(`- Start here, free 30-minute discovery call: ${siteConfig.discoveryCallUrl}`);
+  if (siteConfig.bookingUrl) facts.push(`- All booking options: ${siteConfig.bookingUrl}`);
+  if (siteConfig.flagshipUrl) facts.push(`- Package (6 private coaching calls): ${siteConfig.flagshipUrl}`);
   for (const item of siteConfig.social || []) {
     facts.push(`- ${item.label}: ${item.url}`);
   }

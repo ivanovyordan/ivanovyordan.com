@@ -4,16 +4,14 @@
   "published": true,
   "seo": {
     "title": "Thank you | Yordan Ivanov",
-    "description": "Book your first coaching call with Yordan Ivanov.",
+    "description": "Thank you for your coaching package with Yordan Ivanov.",
     "noindex": true
   },
   "sections": [
     {
       "_block": "cta-section",
       "title": "You're in",
-      "description": "Thank you. If there's a document you're about to send or a meeting you're dreading, bring it to the first call. Book that call at book.ivanovyordan.com, and use the same link for every call after it.",
-      "buttonText": "book your first call",
-      "buttonUrl": "https://book.ivanovyordan.com/"
+      "description": "Thank you. I'll email you a direct link to book your calls, and you book them one at a time, whenever suits you. If there's a document you're about to send or a meeting you're dreading, bring it to the first call."
     }
   ]
 }

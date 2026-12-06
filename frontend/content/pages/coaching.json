@@ -72,6 +72,10 @@
           "answer": "The discovery call is 30 minutes, and the calendar is at the bottom of this page. After that you book each call yourself, so you can put one in the week before the meeting that matters."
         },
         {
+          "question": "How do I pay, and how do I book?",
+          "answer": "I share the price on the discovery call. Calls come in packages of 1, 3 or 6, and you pay once, up front, for the whole package. After you pay, I send you a direct link and you book each call yourself, one at a time, whenever it suits you. When the package is used up and you want more, you pay again for the next one."
+        },
+        {
           "question": "I'd have to pay for this myself.",
           "answer": "Many of my clients expense it through their learning and development budget. I send an invoice you can attach to the request, and on the discovery call I can help you work out how to frame it for your manager."
         },

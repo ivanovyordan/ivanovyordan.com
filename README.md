@@ -20,7 +20,10 @@ AI assistant on the coaching page.
   and `public/_headers` serves them as `text/markdown`
 - **Newsletter signup** is the Substack embed for [Data Gibberish](https://www.datagibberish.com)
 - **Booking** is TidyCal: the free discovery call is embedded on `/coaching` and
-  `/contact`, the paid packages live at [book.ivanovyordan.com](https://book.ivanovyordan.com/)
+  `/contact`. Paid packages (1, 3 or 6 calls) are Stripe payment links that
+  redirect to `/coaching-thank-you`. After payment, the buyer is emailed a
+  direct link to the unlisted `private-coaching-call-prepaid` TidyCal booking
+  type. Invoices come from InvoiceShelf
 - Google Analytics and Facebook Pixel behind a cookie-consent banner, Sentry
   for errors, dark mode, accessibility basics
 
