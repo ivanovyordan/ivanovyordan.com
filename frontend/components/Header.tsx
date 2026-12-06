@@ -9,6 +9,8 @@ const Header: React.FC = () => {
   // Pages are pre-rendered, so every link is a plain one: each page loads with
   // the kit's scripts (menu, motion) running on its own markup.
   const links = navigation;
+  // After buying, the page has its own next step; skip the discovery-call pitch.
+  const showCta = location.pathname !== '/coaching-thank-you';
 
   return (
     <header className="nav nav--split">
@@ -37,16 +39,18 @@ const Header: React.FC = () => {
         <a className="nav__logo" href="/">
           {site.name}
         </a>
-        <div className="nav__actions">
-          <a
-            className="btn btn--primary"
-            href={site.discoveryCallPage}
-            data-track="booking"
-            data-track-loc="header"
-          >
-            Book a discovery call
-          </a>
-        </div>
+        {showCta && (
+          <div className="nav__actions">
+            <a
+              className="btn btn--primary"
+              href={site.discoveryCallPage}
+              data-track="booking"
+              data-track-loc="header"
+            >
+              Book a discovery call
+            </a>
+          </div>
+        )}
         <button className="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
           <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
             <path d="M2 5h14M2 13h14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />

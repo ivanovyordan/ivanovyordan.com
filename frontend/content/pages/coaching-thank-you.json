@@ -11,7 +11,9 @@
     {
       "_block": "cta-section",
       "title": "You're in",
-      "description": "Thank you. I'll email you a direct link to book your calls, and you book them one at a time, whenever suits you. If there's a document you're about to send or a meeting you're dreading, bring it to the first call."
+      "description": "Thank you. Book your first call with the link below, and use the same link for every call after it, one at a time, whenever suits you. If there's a document you're about to send or a meeting you're dreading, bring it to the first call.",
+      "buttonText": "Book your first call",
+      "buttonUrl": "https://book.ivanovyordan.com/private-coaching-call-prepaid"
     }
   ]
 }

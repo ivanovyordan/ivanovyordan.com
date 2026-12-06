@@ -43,9 +43,13 @@ for (const route of routes) {
   const { head, html } = render(route);
   // Function replacers: a literal replacement string would expand "$&" and
   // friends inside the rendered HTML.
-  const page = shell
+  let page = shell
     .replace(HEAD_MARKER, () => head)
     .replace(HTML_MARKER, () => html);
+  // After buying, the page has its own next step: no discovery-call bar.
+  if (route.path === "/coaching-thank-you") {
+    page = page.replace(/[ \t]*<nav class="actionbar"[\s\S]*?<\/nav>\s*/, "");
+  }
   write(route.file, page);
 }
 
